@@ -1,6 +1,10 @@
 # Motion God Mode
 
-[![Motion God Mode, After Effects plugin](https://motiongodmode.netlify.app/img/og-1200x630.jpg)](https://motiongodmode.netlify.app/)
+
+
+https://github.com/user-attachments/assets/efc713b5-2260-4302-a827-45c1fb62b2bd
+
+
 
 This After Effects plugin is insane. It does everything.
 
